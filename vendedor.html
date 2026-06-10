@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de vendedores</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/Img/Logo.svg">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <!-- Logo-->
+            <a class="navbar-brand" href="index.html"><img src="img/Logo.svg" alt="Logo" width="30" height="30" class="d-inline-block align-text-top"> Atacadão do rato</a>
+            <!-- Botão hambúrguer (mobile) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Menu -->
+           <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Integrantes.html"><i class="bi bi-file-earmark-text-fill"></i> Integrantes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cliente.html"><i class="bi bi-person-circle"></i> Clientes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="vendedor.html"><i class="bi bi-person-badge-fill"></i> Vendedor</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+    <h3 class="text-center mb-4">
+        <i class="bi bi-person-badge-fill"></i>
+        Cadastro de Vendedores
+    </h3>
+
+    <div class="mb-3">
+        <label class="form-label fw-bold">Nome</label>
+        <input id="nome" class="form-control" placeholder="Nome">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label fw-bold">Salário</label>
+        <input id="salario" type="number" step="0.01" class="form-control" placeholder="Salário">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label fw-bold">Cargo</label>
+        <select id="cargo" class="form-select">
+            <option value="">Selecione um cargo</option>
+            <option value="Gerente Geral">Gerente Geral</option>
+            <option value="Gerente Comercial">Gerente Comercial</option>
+            <option value="Supervisor de Vendas">Supervisor de Vendas</option>
+            <option value="Coordenador de Vendas">Coordenador de Vendas</option>
+            <option value="Representante Comercial">Representante Comercial</option>
+            <option value="Consultor de Vendas">Consultor de Vendas</option>
+            <option value="Vendedor Interno">Vendedor Interno</option>
+            <option value="Vendedor Externo">Vendedor Externo</option>
+        </select>
+    </div>
+
+    <div class="d-flex gap-2 mb-3">
+        <button id="salvar" class="btn btn-primary">
+            Salvar
+        </button>
+
+        <button id="cancelar" class="btn btn-secondary">
+            <i class="bi bi-x-circle"></i> Cancelar
+        </button>
+    </div>
+
+    <small id="status" class="text-muted"></small>
+
+    <table class="table mt-3 table-bordered table-striped table-hover table-sm">
+        <tbody id="lista"></tbody>
+    </table>
+</div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <script src="js/firebase.js"></script>
+    <script src="js/vendedor.js"></script>
+</body>
+
+</html>
