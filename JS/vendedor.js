@@ -52,7 +52,7 @@ ref.on("value", dados_tabela => {
                     </button>
                 </td>
                 <td>
-                    <button class="btn btn-outline-warning btn-sm" onclick="editar('${id}','${reg.nome}','${reg.email}', '${reg.telefone}')">
+                    <button class="btn btn-outline-warning btn-sm" onclick="editar('${id}','${reg.nome}','${reg.salario}', '${reg.cargo}')">
                         <i class="bi bi-pen"></i>
                     </button>
                 </td>
@@ -64,7 +64,7 @@ ref.on("value", dados_tabela => {
 function limpar() {
     $("#nome").val("");
     $("#salario").val("");
-     $("#cargo").val("");
+    $("#cargo").val("");
     $("#nome").focus();
 }
 
